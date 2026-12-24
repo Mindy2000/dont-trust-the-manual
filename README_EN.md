@@ -10,6 +10,17 @@ Meet Tiaotiao (条条), a resident of this paper world. Observe, experiment, and
 
 The game currently uses **Chinese** for its story, puzzle text, and instructions. This English README does not add an English in-game language option.
 
+<p align="center">
+  <img src="docs/showcase/cover.png" alt="The cover of the manual" width="47%">
+  <img src="docs/showcase/page.png" alt="The first page and Tiaotiao" width="47%">
+</p>
+
+## On the first page
+
+Read the instruction, then try a gesture and watch how the paper reacts. The first hint gives you something to look at before revealing the solution.
+
+![How it works](docs/showcase/architecture-en.svg)
+
 ## Features
 
 - Twenty-eight connected puzzles: objects and observations from earlier pages become conditions for later ones. Mechanics include touch, moving printed color, measurement, boundaries, balance, bridges, light, mirrors, layered pages, footnotes, binding, checking rules, routing a thread around obstacles, folding a boat, and setting sail.

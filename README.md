@@ -6,9 +6,20 @@
 
 和纸片居民「条条」一起，观察、尝试，把遗失的物件、证词与记忆接回去，修复说明书，带着写给下一位读者的信驶向书外。
 
-**在线试玩：** https://mindy2000.github.io/dont-trust-the-manual/
+**[在线试玩 ↗](https://mindy2000.github.io/dont-trust-the-manual/)**　·　[单文件源码](index.html)
 
 游戏目前以中文提供，英文文档不代表游戏内已支持英文切换。
+
+<p align="center">
+  <img src="docs/showcase/cover.png" alt="说明书封面" width="47%">
+  <img src="docs/showcase/page.png" alt="第一关与纸片居民条条" width="47%">
+</p>
+
+## 第一页怎么玩
+
+先读纸面上的指令，再试着操作页面，看看它实际发生了什么。卡住时先打开一层提示，给自己留一点发现答案的空间。
+
+![核心流程](docs/showcase/architecture.svg)
 
 ## 作品特点
 
